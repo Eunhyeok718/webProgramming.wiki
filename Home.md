@@ -1,1 +1,1 @@
-[[https://github.com/webprogramming-hansei]]
+[[https://github.com/webprogramming-hansei/webprogramming-lecture-site]]
